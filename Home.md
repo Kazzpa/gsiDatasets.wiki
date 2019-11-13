@@ -11,13 +11,15 @@ __Requisitos para el TC:__
 	* Contraseña: WcSxYOaAXu2LuWFofzcH
 	* URL: https://my.asos.com/identity/login?signin=39519af8cdf61599056b379e178e3605
 	
-__Pasos para el test:__
+__Pasos para el test:__ 
+
+
 | Paso | Acción  | Resultado |
 |------|---------|-----------|
-|1 | Navegar hasta la direccion del login | La web se abre normalmente|
-|2 | Introducir el usuario correcto en su campo | Credenciales introducidos correctamente|
-|3 | Introducir la contraseña correcta en el campo contraseña | Credenciales introducidos correctamente|
-|4 | Pulsar boton de login | El usuario se ha logeado sin problemas|
+| 1    | Navegar hasta la direccion del login | La web se abre normalmente     |
+| 2    |   Introducir el usuario correcto en su campo      |  Credenciales introducidos correctamente         |
+| 3   |    Introducir la contraseña correcta en el campo contraseña     |      Credenciales introducidos correctamente     |
+| 4 | Pulsar boton de login | El usuario se ha logeado sin problemas |
 
 ### Test case 5.2 _Login_
 
@@ -32,12 +34,12 @@ __Requisitos para el TC:__
 	
 __Pasos para el test:__
 
-Paso | Acción | Resultado esperado
-____________________________________
-1 | Navegar hasta la direccion del login | La web se abre normalmente
-2 | Introducir un usuario incorrecto en su campo | Credenciales introducidos sin problemas
-3 | Introducir una contraseña incorrecta | Credenciales introducidos sin problemas
-4 | Pulsar boton de login | No se produce ninguna accion mas alla del mensaje de error pidiendo el email correcto
+| Paso | Acción  | Resultado |
+|------|---------|-----------|
+| 1 | Navegar hasta la direccion del login | La web se abre normalmente |
+| 2 | Introducir un usuario incorrecto en su campo | Credenciales introducidos sin problemas |
+| 3 | Introducir una contraseña incorrecta | Credenciales introducidos sin problemas |
+| 4 | Pulsar boton de login | No se produce ninguna accion mas alla del mensaje de error pidiendo el email correcto |
 
 ### Test case 5.3 _Login_
 
