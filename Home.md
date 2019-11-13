@@ -12,13 +12,12 @@ __Requisitos para el TC:__
 	* URL: https://my.asos.com/identity/login?signin=39519af8cdf61599056b379e178e3605
 	
 __Pasos para el test:__
-
-Paso | Acción | Resultado esperado
-____________________________________
-1 | Navegar hasta la direccion del login | La web se abre normalmente
-2 | Introducir el usuario correcto en su campo | Credenciales introducidos correctamente
-3 | Introducir la contraseña correcta en el campo contraseña | Credenciales introducidos correctamente
-4 | Pulsar boton de login | El usuario se ha logeado sin problemas
+| Paso | Acción  | Resultado |
+|------|---------|-----------|
+|1 | Navegar hasta la direccion del login | La web se abre normalmente|
+|2 | Introducir el usuario correcto en su campo | Credenciales introducidos correctamente|
+|3 | Introducir la contraseña correcta en el campo contraseña | Credenciales introducidos correctamente|
+|4 | Pulsar boton de login | El usuario se ha logeado sin problemas|
 
 ### Test case 5.2 _Login_
 
